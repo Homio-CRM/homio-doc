@@ -23,6 +23,7 @@ export const TEMAS: Record<string, Tema> = {
   'Oportunidades e funil': { icone: 'Kanban', doc: '/docs/oportunidades', suporte: 'Oportunidades' },
   Automações: { icone: 'Workflow', doc: '/docs/automacoes', suporte: 'Automação' },
   Conversas: { icone: 'MessagesSquare', doc: '/docs/conversas', suporte: 'Conversas' },
+  'Equipe e acesso': { icone: 'UserPlus', doc: '/docs/usuarios-e-permissoes', suporte: 'Configurações' },
 };
 
 export function temaInfo(tema: string): Tema {
